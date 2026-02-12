@@ -1,0 +1,88 @@
+﻿using System;
+using System.Windows.Forms;
+using MySql.Data.MySqlClient;
+
+namespace MemoApp
+{
+    public partial class Form1 : Form
+    {
+        // MySQL 连接字符串
+        string connStr = "server=172.16.2.26;user=root;password=ae21215926;database=memo_db;";
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        // 添加
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtContent.Text))
+            {
+                MessageBox.Show("请输入内容");
+                return;
+            }
+
+            using (MySqlConnection conn = new MySqlConnection(connStr))
+            {
+                conn.Open();
+                string sql = "INSERT INTO memo(content) VALUES (@content)";
+                MySqlCommand cmd = new MySqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@content", txtContent.Text);
+                cmd.ExecuteNonQuery();
+            }
+
+            txtContent.Clear();
+            LoadData();
+        }
+
+        // 删除
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            if (listBox1.SelectedItem == null)
+            {
+                MessageBox.Show("请选择要删除的记录");
+                return;
+            }
+
+            string selected = listBox1.SelectedItem.ToString();
+            int id = int.Parse(selected.Split(':')[0]);
+
+            using (MySqlConnection conn = new MySqlConnection(connStr))
+            {
+                conn.Open();
+                string sql = "DELETE FROM memo WHERE id = @id";
+                MySqlCommand cmd = new MySqlCommand(sql, conn);
+                cmd.Parameters.AddWithValue("@id", id);
+                cmd.ExecuteNonQuery();
+            }
+
+            LoadData();
+        }
+
+        // 显示
+        private void btnLoad_Click(object sender, EventArgs e)
+        {
+            LoadData();
+        }
+
+        // 读取数据
+        private void LoadData()
+        {
+            listBox1.Items.Clear();
+
+            using (MySqlConnection conn = new MySqlConnection(connStr))
+            {
+                conn.Open();
+                string sql = "SELECT id, content FROM memo";
+                MySqlCommand cmd = new MySqlCommand(sql, conn);
+                MySqlDataReader reader = cmd.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    listBox1.Items.Add($"{reader["id"]}: {reader["content"]}");
+                }
+            }
+        }
+    }
+}

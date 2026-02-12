@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\memoapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|solutionrelative:memoapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|c:\\users\\1\\desktop\\2027 test\\2027last\\memoapp\\memoapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|solutionrelative:memoapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|c:\\users\\1\\desktop\\2027 test\\2027last\\memoapp\\memoapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA89A273-2CA0-61AD-BB97-0BA8C3F10A87}|MemoApp\\MemoApp.csproj|solutionrelative:memoapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.cs",
+              "RelativeDocumentMoniker": "MemoApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.cs",
+              "RelativeToolTip": "MemoApp\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:23:03.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MemoApp\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.Designer.cs",
+              "RelativeToolTip": "MemoApp\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:05:44.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.cs",
+              "RelativeDocumentMoniker": "MemoApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\2027 test\\2027last\\MemoApp\\MemoApp\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "MemoApp\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:26:55.198Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

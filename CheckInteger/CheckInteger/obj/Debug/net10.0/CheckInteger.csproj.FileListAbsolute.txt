@@ -1,0 +1,15 @@
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\bin\Debug\net10.0\CheckInteger.exe
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\bin\Debug\net10.0\CheckInteger.deps.json
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\bin\Debug\net10.0\CheckInteger.runtimeconfig.json
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\bin\Debug\net10.0\CheckInteger.dll
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\bin\Debug\net10.0\CheckInteger.pdb
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.AssemblyInfoInputs.cache
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.AssemblyInfo.cs
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.sourcelink.json
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.dll
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\refint\CheckInteger.dll
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.pdb
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\CheckInteger.genruntimeconfig.cache
+C:\Users\1\Desktop\2027 test\2027last\CheckInteger\CheckInteger\obj\Debug\net10.0\ref\CheckInteger.dll
